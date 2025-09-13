@@ -177,3 +177,6 @@ git push origin feature/your-change
 ## License
 
 Free to use and adapt. Attribution appreciated if shared publicly.
+
+✨ Following these ensures smooth collaboration with **Kartik Chilkoti** and helps build impactful projects together.
+Email: chilkotikartik@gmail.com
